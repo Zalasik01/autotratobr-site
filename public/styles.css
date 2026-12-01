@@ -2,16 +2,16 @@
   --fundo: #FAFAF8; --sup: #FFFFFF; --sel: #F1F1EE; --texto: #16191C; --sec: #5C6066;
   --borda: #E4E4DF; --borda-forte: #C9C9C2; --azul: #1F4FA8; --amarelo: #F5C400;
   --lucro: #0F7B4B; --prejuizo: #C62828;
-  --cond: "Barlow Condensed", "Arial Narrow", "Roboto Condensed", system-ui, sans-serif;
-  --corpo: "Barlow", system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+  --cond: "Nunito Sans", system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+  --corpo: "Nunito Sans", system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
 }
 * { box-sizing: border-box; }
 html { scroll-behavior: smooth; scroll-padding-top: 72px; }
 body { margin: 0; background: var(--fundo); color: var(--texto); font-family: var(--corpo); font-size: 1.0625rem; line-height: 1.55; -webkit-text-size-adjust: 100%; }
 img, svg { max-width: 100%; display: block; }
-h1, h2, h3 { font-family: var(--cond); font-weight: 700; line-height: 1.05; margin: 0; }
-h1 { font-size: clamp(2.6rem, 8vw, 4.4rem); }
-h2 { font-size: clamp(1.9rem, 5vw, 2.7rem); }
+h1, h2, h3 { font-family: var(--cond); font-weight: 800; line-height: 1.1; letter-spacing: -0.01em; margin: 0; }
+h1 { font-size: clamp(2.2rem, 7vw, 3.6rem); }
+h2 { font-size: clamp(1.6rem, 4.5vw, 2.2rem); }
 h3 { font-size: 1.5rem; }
 p { margin: 0 0 1em; }
 a { color: var(--azul); }
@@ -22,7 +22,7 @@ a { color: var(--azul); }
 
 .topo { position: sticky; top: 0; z-index: 50; background: var(--fundo); border-bottom: 1px solid var(--borda); }
 .topo .wrap { display: flex; align-items: center; justify-content: space-between; gap: 12px; min-height: 60px; }
-.marca { display: inline-flex; align-items: center; gap: 8px; text-decoration: none; color: var(--texto); font-family: var(--cond); font-weight: 700; font-size: 1.5rem; }
+.marca { display: inline-flex; align-items: center; gap: 8px; text-decoration: none; color: var(--texto); font-family: var(--cond); font-weight: 800; font-size: 1.5rem; }
 .marca i { width: 8px; height: 8px; background: var(--amarelo); display: inline-block; border-radius: 50%; }
 .marca b { color: var(--azul); }
 .topo nav { display: flex; align-items: center; gap: 4px 18px; }
@@ -52,18 +52,18 @@ a { color: var(--azul); }
 .cartao-corpo { padding: 16px; display: grid; gap: 12px; }
 .rotulo { color: var(--sec); font-size: .9rem; font-weight: 500; margin: 0; }
 .marca-v { margin: 0; }
-.modelo { font-family: var(--cond); font-weight: 700; font-size: 1.6rem; line-height: 1.15; margin: 0; }
+.modelo { font-family: var(--cond); font-weight: 800; font-size: 1.4rem; line-height: 1.15; margin: 0; }
 .versao { color: var(--sec); margin: 0; font-size: .95rem; }
 .chips { display: flex; flex-wrap: wrap; gap: 4px; }
 .chip { background: var(--sel); color: var(--sec); font-size: .85rem; font-weight: 500; padding: 2px 8px; border-radius: 2px; }
-.preco { font-family: var(--cond); font-weight: 700; font-size: 2.6rem; line-height: 1; margin: 0; font-variant-numeric: tabular-nums; }
+.preco { font-family: var(--cond); font-weight: 800; font-size: 2.1rem; line-height: 1; margin: 0; font-variant-numeric: tabular-nums; }
 .dif { color: var(--lucro); font-weight: 700; margin: 0; }
 .status { display: inline-flex; align-items: center; gap: 6px; font-size: .85rem; font-weight: 500; background: var(--sup); padding: 2px 8px 2px 6px; border-radius: 2px; }
 .ex-aviso { color: var(--sec); font-size: .9rem; margin: 10px 0 0; max-width: 360px; }
 
 .placa { display: inline-block; width: 68px; background: #fff; border: 1px solid var(--borda-forte); border-radius: 2px; overflow: hidden; line-height: 1; text-align: center; }
 .placa b { display: block; background: #1F4FA8; color: #fff; font-size: 6px; letter-spacing: 1px; line-height: 6.5px; padding: 2px 0; font-weight: 700; }
-.placa span { display: block; font-family: var(--cond); font-weight: 700; font-size: 17px; letter-spacing: 1.5px; color: var(--texto); padding: 3px 0 2px; }
+.placa span { display: block; font-family: var(--cond); font-weight: 800; font-size: 17px; letter-spacing: 1.5px; color: var(--texto); padding: 3px 0 2px; }
 .placa-g { width: 112px; } .placa-g b { font-size: 9px; line-height: 10px; } .placa-g span { font-size: 28px; }
 
 .secao { padding: 56px 0; border-top: 1px solid var(--borda); }
@@ -76,7 +76,7 @@ a { color: var(--azul); }
 @media (min-width: 1000px) { .passos { grid-template-columns: repeat(4, 1fr); } }
 .passo, .rec, .marco { background: var(--sup); border: 1px solid var(--borda); border-radius: 2px; padding: 20px; }
 .sup .rec { background: var(--fundo); }
-.passo-n { font-family: var(--cond); font-weight: 700; font-size: 2.4rem; color: var(--azul); line-height: 1; display: block; margin-bottom: 8px; }
+.passo-n { font-family: var(--cond); font-weight: 800; font-size: 2rem; color: var(--azul); line-height: 1; display: block; margin-bottom: 8px; }
 .passo p, .rec p, .marco p { color: var(--sec); margin: 8px 0 0; }
 
 .recursos { display: grid; gap: 16px; }
