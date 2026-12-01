@@ -1,1 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="10" fill="#14171a"/><rect x="5" y="14" width="54" height="36" rx="5" fill="#f1ead8"/><rect x="5" y="14" width="54" height="10" rx="5" fill="#1f4aa8"/><rect x="5" y="19" width="54" height="5" fill="#1f4aa8"/><text x="32" y="45" text-anchor="middle" font-family="Impact,Arial Narrow,sans-serif" font-size="18" fill="#14171a">ATB</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <rect width="1024" height="1024" fill="#171B22"/><g transform="translate(512 512) scale(1.18) translate(-512 -589)">
+  <path fill="#F4EFE0" d="M170 650 V560 Q170 520 212 510 L322 488 L404 396 Q424 374 456 374 L644 374 Q676 374 696 396 L778 488 L818 498 Q858 508 858 552 V650 Z"/>
+  <path fill="#171B22" d="M436 408 L366 488 H496 V408 Z M528 408 V488 H742 L672 408 Z"/>
+  <circle cx="330" cy="660" r="92" fill="#0E1117"/><circle cx="330" cy="660" r="42" fill="#F4EFE0"/>
+  <circle cx="702" cy="660" r="92" fill="#0E1117"/><circle cx="702" cy="660" r="42" fill="#F4EFE0"/>
+  <rect x="800" y="528" width="58" height="30" fill="#F5C400"/>
+<rect x="150" y="778" width="724" height="26" fill="#F5C400"/></g></svg>
