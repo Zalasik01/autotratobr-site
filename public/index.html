@@ -1,0 +1,221 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AutoTratoBR - o jogo de loja de carros que se ganha na negociação</title>
+<meta name="description" content="AutoTratoBR é um jogo de gerenciar uma loja de veículos: compre, reforme, negocie e venda carros reais com preços da tabela FIPE. No navegador do PC e do celular. Em desenvolvimento.">
+<meta name="theme-color" content="#14171a">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="AutoTratoBR - compre, reforme, negocie e venda">
+<meta property="og:description" content="Jogo de loja de veículos com marcas e preços da tabela FIPE, economia viva, negociação e ranking. Em desenvolvimento. Jogue no navegador.">
+<meta property="og:image" content="og.svg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="pular" href="#conteudo">Pular para o conteúdo</a>
+
+<header class="topo">
+  <a class="marca" href="#inicio" aria-label="AutoTratoBR, início">
+    <span class="marca-placa" aria-hidden="true">ATB</span>
+    <span class="marca-nome">AutoTrato<b>BR</b></span>
+  </a>
+  <nav aria-label="Principal">
+    <a href="#como">Como funciona</a>
+    <a href="#recursos">Recursos</a>
+    <a href="#roadmap">Roadmap</a>
+    <a class="btn btn-mini" href="https://autotratobr.nicolas-zalasik.workers.dev">Jogar agora</a>
+  </nav>
+</header>
+
+<main id="conteudo">
+
+<section class="hero" id="inicio">
+  <div class="hero-texto">
+    <p class="selo"><span class="selo-ponto" aria-hidden="true"></span> Em desenvolvimento, fase inicial</p>
+    <h1>Lucro se faz<br>na <em>negociação</em>.</h1>
+    <p class="lide">AutoTratoBR é um jogo em que você toca uma loja de carros: compra bem, reforma com critério, negocia melhor que o cliente e não deixa estoque parado. Marcas e preços de referência vêm da tabela FIPE.</p>
+    <div class="acoes">
+      <a class="btn" href="https://autotratobr.nicolas-zalasik.workers.dev">Jogar agora</a>
+      <a class="btn btn-sec" href="#como">Ver como funciona</a>
+    </div>
+    <p class="nota">Roda no navegador do PC e do celular. Sem instalar nada. O jogo ainda está sendo construído e muda com frequência.</p>
+  </div>
+
+  <div class="hero-arte" aria-hidden="true">
+    <svg viewBox="0 0 560 400" role="img" focusable="false">
+      <title>Ilustração: placa de carro e um carro de lado no pátio</title>
+      <!-- chão do pátio -->
+      <rect x="0" y="318" width="560" height="82" fill="#0c0e10"/>
+      <g stroke="#f2c230" stroke-width="5" stroke-dasharray="34 26"><path d="M0 372H560"/></g>
+      <!-- placa -->
+      <g class="placa-flutua"><g transform="translate(40 36) rotate(-4)">
+        <rect width="300" height="140" rx="14" fill="#f1ead8" stroke="#14171a" stroke-width="5"/>
+        <path d="M0 14a14 14 0 0 1 14-14h272a14 14 0 0 1 14 14v34H0z" fill="#1f4aa8"/>
+        <text x="150" y="36" text-anchor="middle" class="svg-bold" font-size="22" fill="#f1ead8" letter-spacing="7">BRASIL</text>
+        <circle cx="26" cy="26" r="7" fill="#f2c230"/>
+        <text x="150" y="116" text-anchor="middle" class="svg-disp" font-size="74" fill="#14171a">ATB 1R0</text>
+      </g>
+      </g>
+      <!-- etiqueta de preço -->
+      <g transform="translate(372 66) rotate(7)">
+        <path d="M0 0h140v90H34L0 56z" fill="#f2c230" stroke="#14171a" stroke-width="4" stroke-linejoin="round"/>
+        <circle cx="16" cy="28" r="5" fill="#14171a"/>
+        <text x="40" y="34" class="svg-bold" font-size="13" fill="#14171a" letter-spacing="2">OFERTA</text>
+        <text x="40" y="72" class="svg-disp" font-size="34" fill="#14171a">R$ 38 mil</text>
+      </g>
+      <!-- carro (silhueta genérica, sem marca) -->
+      <g transform="translate(70 196)">
+        <path d="M10 98v-30c0-9 6-16 15-18l60-12 52-38c6-4 12-6 19-6h92c9 0 17 4 23 10l40 40 52 10c9 2 15 9 15 18v26z" fill="#d6402b" stroke="#14171a" stroke-width="5" stroke-linejoin="round"/>
+        <path d="M150 10l-36 34h86V10zM212 10v34h92l-30-28c-3-4-8-6-13-6z" fill="#9fc3d6" stroke="#14171a" stroke-width="4" stroke-linejoin="round"/>
+        <path d="M30 70h30" stroke="#14171a" stroke-width="4" stroke-linecap="round"/>
+        <rect x="372" y="62" width="22" height="12" rx="4" fill="#f2c230" stroke="#14171a" stroke-width="3"/>
+        <g class="roda"><circle cx="100" cy="102" r="30" fill="#14171a"/><circle cx="100" cy="102" r="13" fill="#b9b3a2"/></g>
+        <g class="roda"><circle cx="318" cy="102" r="30" fill="#14171a"/><circle cx="318" cy="102" r="13" fill="#b9b3a2"/></g>
+      </g>
+    </svg>
+  </div>
+</section>
+
+<div class="faixa" role="presentation" aria-hidden="true">
+  <span>COMPRAR</span><i></i><span>REFORMAR</span><i></i><span>NEGOCIAR</span><i></i><span>VENDER</span><i></i>
+  <span>COMPRAR</span><i></i><span>REFORMAR</span><i></i><span>NEGOCIAR</span><i></i><span>VENDER</span><i></i>
+</div>
+
+<section class="secao" id="como" aria-labelledby="t-como">
+  <div class="cab">
+    <p class="rotulo">01 / O ciclo</p>
+    <h2 id="t-como">Comprar, reformar, vender. Repetir.</h2>
+    <p>Cada volta rende dinheiro, reputação e experiência para a loja crescer. Parece simples, até o carro que você comprou caro começar a ficar parado no pátio.</p>
+  </div>
+
+  <ol class="passos">
+    <li class="passo p1">
+      <span class="passo-n" aria-hidden="true">1</span>
+      <div>
+        <h3>Compre bem</h3>
+        <p>Anúncios de particulares, trocas e, mais à frente, leilões. Compare com o preço da FIPE, desconfie do estado do carro e negocie o valor antes de fechar.</p>
+      </div>
+    </li>
+    <li class="passo p2">
+      <span class="passo-n" aria-hidden="true">2</span>
+      <div>
+        <h3>Reforme com critério</h3>
+        <p>Mecânica, funilaria, pintura, lavagem. Cada serviço custa tempo e dinheiro e sobe o valor do carro. Nem toda reforma compensa: faça a conta.</p>
+      </div>
+    </li>
+    <li class="passo p3">
+      <span class="passo-n" aria-hidden="true">3</span>
+      <div>
+        <h3>Anuncie e negocie</h3>
+        <p>Cada cliente tem orçamento, gosto e paciência. Ele oferece, você aceita, recusa ou contrapropõe. Esticar demais pode fechar o negócio melhor, ou perder a venda.</p>
+      </div>
+    </li>
+    <li class="passo p4">
+      <span class="passo-n" aria-hidden="true">4</span>
+      <div>
+        <h3>Venda e invista</h3>
+        <p>O lucro volta para a loja: mais espaço no pátio, oficina melhor, vitrine mais atraente. Aí o ciclo recomeça num nível acima.</p>
+      </div>
+    </li>
+  </ol>
+</section>
+
+<section class="secao escura" id="recursos" aria-labelledby="t-rec">
+  <div class="cab">
+    <p class="rotulo">02 / O que tem no jogo</p>
+    <h2 id="t-rec">Pensado para dar trabalho pensar.</h2>
+  </div>
+
+  <div class="recursos">
+    <article class="rec rec-grande">
+      <h3>Negociação é o jogo</h3>
+      <p>Compra e venda são conversas em rodadas, com risco. Cada contraproposta gasta a paciência do cliente. A reputação da loja e a qualidade da vitrine pesam no resultado.</p>
+      <div class="ex" aria-label="Exemplo de rodadas de negociação">
+        <p class="ex-linha cliente"><span>Cliente</span> oferece R$ 34.000</p>
+        <p class="ex-linha voce"><span>Você</span> contrapropõe R$ 37.500</p>
+        <p class="ex-linha cliente"><span>Cliente</span> sobe para R$ 35.800</p>
+        <p class="ex-linha pac">Paciência do cliente: <b class="medidor" aria-label="Quase no fim"><i style="width:28%"></i></b></p>
+      </div>
+      <p class="aviso-ex">Exemplo ilustrativo do tipo de conversa, não é uma captura do jogo.</p>
+    </article>
+
+    <article class="rec">
+      <h3>Veículos reais</h3>
+      <p>Marcas, modelos, anos e preços de referência vêm da tabela FIPE, importada para o nosso banco. Você reconhece o que está vendendo.</p>
+    </article>
+
+    <article class="rec">
+      <h3>Economia viva</h3>
+      <p>Preços sobem e descem com oferta, demanda, época do ano e eventos. Carro parado perde valor. Ninguém lucra sempre do mesmo jeito.</p>
+    </article>
+
+    <article class="rec rec-larga">
+      <h3>Ranking</h3>
+      <p>Compare sua loja com a de outros jogadores: patrimônio, lucro da semana, vendas, reputação e o melhor negócio. As regras de dinheiro rodam no servidor para a disputa ser justa.</p>
+    </article>
+
+    <article class="rec">
+      <h3>Leve, no navegador</h3>
+      <p>Sessões curtas, feito para caber no celular. Abra o link e jogue, no PC ou no telefone.</p>
+    </article>
+  </div>
+</section>
+
+<section class="secao" id="roadmap" aria-labelledby="t-road">
+  <div class="cab">
+    <p class="rotulo">03 / Em desenvolvimento</p>
+    <h2 id="t-road">Estrada à frente.</h2>
+    <p>O AutoTratoBR está na fase inicial. O jogo já está no ar para testar, mas muita coisa abaixo ainda não existe. A ordem pode mudar conforme o que for divertido de verdade.</p>
+  </div>
+
+  <ol class="estrada">
+    <li class="marco agora">
+      <span class="marco-estado">Agora</span>
+      <h3>Loop básico</h3>
+      <p>Comprar, vender e negociar o essencial numa loja única.</p>
+    </li>
+    <li class="marco">
+      <span class="marco-estado">Próximo</span>
+      <h3>Oficina e profundidade</h3>
+      <p>Reformas, depreciação, estado dos veículos e funcionários.</p>
+    </li>
+    <li class="marco">
+      <span class="marco-estado">Depois</span>
+      <h3>Mercado vivo</h3>
+      <p>Demanda dinâmica, eventos econômicos, impostos e crédito.</p>
+    </li>
+    <li class="marco">
+      <span class="marco-estado">Depois</span>
+      <h3>Ranking e temporadas</h3>
+      <p>Disputa entre lojas, conquistas e missões.</p>
+    </li>
+    <li class="marco">
+      <span class="marco-estado">Ideia</span>
+      <h3>Leilão e mercado entre jogadores</h3>
+      <p>Ainda em estudo. Sem data.</p>
+    </li>
+  </ol>
+</section>
+
+<section class="chamada" aria-labelledby="t-cta">
+  <div class="chamada-placa">
+    <h2 id="t-cta">Abra a loja.</h2>
+    <p>Está em construção, então espere arestas. Seu olhar de comprador ajuda a deixar o jogo melhor.</p>
+    <a class="btn" href="https://autotratobr.nicolas-zalasik.workers.dev">Jogar agora</a>
+  </div>
+</section>
+
+</main>
+
+<footer class="rodape">
+  <p><strong>AutoTratoBR</strong> &middot; jogo em desenvolvimento.</p>
+  <p class="peq">Valores de referência baseados na tabela FIPE. Nomes de marcas e modelos aparecem apenas como referência factual; este site não usa logos nem fotos de montadoras. AutoTratoBR não tem ligação com a FIPE nem com fabricantes. Este site não coleta dados pessoais.</p>
+</footer>
+
+<script src="app.js" defer></script>
+</body>
+</html>
